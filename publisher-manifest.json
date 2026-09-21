@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "73eac5df459f1c8e5748d06b",
+  "owner": "qkhysdcbd",
+  "repo": "page-d46127e383fb6844f2f0fdce",
+  "title": "飞机TNT",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d46127e383fb6844f2f0fdce",
+      "a": "飞机TNT",
+      "b": "2027最新官网",
+      "entity": "飞机TNT",
+      "brand": "飞机TNT",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "491d25d06fa0a39e700a773a8b8b001a85474f6428be0d55826387153fc4c31b",
+      "content": {
+        "primary_entity": "飞机TNT",
+        "keyword1": "飞机TNT",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，路由器与桌面端各有对应订阅方式。",
+          "AI_CLIENTS_TITLE": "客户端与设备适配",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求挑好套餐，再依客户端文档配置订阅。",
+          "AI_CLOSING_TITLE": "选对套餐，稳定连接",
+          "AI_DESCRIPTION": "，飞机TNT 提供基础版、旗舰版与团队版三档订阅，月付从 ¥15 起，年付最高可省约两个月费用。基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备并带 IPLC 专线游戏加速；团队版每月 1000GB，支持 20 台设备与专属节点。按设备数量、流量消耗与流媒体需求选择即可。",
+          "AI_FEATURES_INTRO": "从流量、设备台数与订阅周期三个角度比较套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按日常用量匹配档位。",
+          "AI_FEATURE_TEXT_2": "同时在线设备从 3 台到 20 台，多设备用户优先考虑旗舰版或团队版。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "流量档位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "计费周期",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅配置，按三步操作。",
+          "AI_GUIDE_TITLE": "订阅上手三步",
+          "AI_HERO_INTRO": "飞机TNT 面向需要稳定跨境连接的场景，提供基础版、旗舰版与团队版三档订阅。按每月流量、同时在线设备数量与流媒体或游戏加速需求选择套餐，月付从 ¥15 起，年付方案更划算。",
+          "AI_HERO_SUBTITLE": "按设备与流量选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付更省，最高省约两个月",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线加速",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与游戏，团队版面向多设备场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认每月流量、同时在线设备数量与主要用途，选出对应档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，核对系统版本与网络环境是否满足。",
+          "AI_STEP_TEXT_3": "按照对应客户端文档导入订阅信息，完成连接配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "连接方案，按需选择",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "飞机TNT 支持哪些设备使用？",
+          "AI_FAQ_ANSWER_1": "飞机TNT 可在手机、电脑等常见客户端上配置使用，具体支持情况取决于所选客户端与设备系统，订购前请确认套餐中的设备数量限制。",
+          "AI_FAQ_QUESTION_2": "三档套餐的流量和价格有什么区别？",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB 售价 ¥15/月，旗舰版 300GB 售价 ¥35/月，团队版 1000GB 售价 ¥85/月，年付分别为 ¥150、¥350 与 ¥850。",
+          "AI_FAQ_QUESTION_3": "可以同时几台设备在线？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量可能导致连接受限，建议按实际设备数选择套餐。",
+          "AI_FAQ_QUESTION_4": "年付和月付哪种更划算？",
+          "AI_FAQ_ANSWER_4": "年付价格约为十个月月付费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。长期使用可选年付，短期体验可选月付。",
+          "AI_FAQ_QUESTION_5": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "获取订阅地址后，在所选客户端的订阅或配置页面粘贴导入，保存并更新节点即可。不同客户端操作略有差异，请参考对应客户端文档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "npyza.cn",
+    "host": "npyza.cn"
+  },
+  "file_hashes": {
+    "index.html": "269883db91e30305c627866364be008d4bde8cd10e45ed0f03de4577e85aa696",
+    "sitemap.xml": "0c0f36f48111ca03d080d6936e9ae88282e692821c7eda9cf7136b6711ab8e10",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b54ae723f5d0c2b13552526fdf2b102f599356e7372eddb7aa7ac8f06e38faaa",
+    "robots.txt": "29230d87891475d9b6730f9f54e0ff0aec2571e7472c8317aa89586b833387ff",
+    "7081edf9717872d2a98cbd204a1faaa4.txt": "4838f1ec82ab771b7cf7720ae059d8342de5b336b7dcaf59652846bfd6986d5d"
+  },
+  "revision": "f6bb5c49364c79fcb55aef33b591c3215a49c01279d94e09ce5ec75e46f67d47"
+}
